@@ -1,0 +1,27 @@
+{
+  "alerts": {
+    "type": "none",
+    "webhook_url": ""
+  },
+  "check_site": {
+    "sites": [
+      {
+        "name": "Example site",
+        "url": "https://example.com",
+        "expect_text": "Example Domain",
+        "timeout_seconds": 30
+      }
+    ]
+  },
+  "watch_page": {
+    "pages": [
+      {
+        "name": "Example heading",
+        "url": "https://example.com",
+        "selector": "h1",
+        "alert_below": null,
+        "timeout_seconds": 30
+      }
+    ]
+  }
+}
